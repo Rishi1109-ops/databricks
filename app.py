@@ -1,3 +1,6 @@
-Print("hello world")
+print("hello world")
+print("rishi")
 print("Git practice app")
 x = 1
+y = 2
+print(x + y)
