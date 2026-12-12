@@ -7,3 +7,4 @@ x = 1
 y = 2
 print(x + y)
 print(x+y+3+5+6)
+print(3+7+8)
